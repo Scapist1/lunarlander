@@ -5,7 +5,7 @@ int Control(int altitude) {
 
   if (altitude > 100) {
     thruster = 1;
-  } else if (altitude > 0) {
+  } else if (altitude >= 0) {
     thruster = 0;
   } else {
     thruster = 1;
